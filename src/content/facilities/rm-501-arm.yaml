@@ -1,0 +1,9 @@
+# Source: Brian, 2026-12-12 (photos; model printed on the arm and its base).
+name:
+  en: "Mitsubishi RM-501 Movemaster II robotic arm"
+  zh: "Mitsubishi RM-501 Movemaster II 機械手臂"
+category: robot
+note:
+  en: "Five-axis; overhead and wrist cameras for vision-guided picking"
+  zh: "五軸，搭配俯視相機與手腕相機做視覺導引夾取"
+order: 5

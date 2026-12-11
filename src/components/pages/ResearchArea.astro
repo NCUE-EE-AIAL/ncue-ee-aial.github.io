@@ -42,7 +42,7 @@ const memberNames = people.map((p) => p.data.name.en);
       <div class="prose"><Content /></div>
       {area.data.showcase.length > 0 && (
         <section class="showcase" aria-labelledby="showcase-h">
-          <h2 id="showcase-h" class="showcase-h">{t('research.showcase', lang)}</h2>
+          <h2 id="showcase-h" class="showcase-h">{area.data.showcaseTitle ?? t('research.showcase', lang)}</h2>
           {area.data.showcase.map((s, i) => {
             const Tag = s.href ? 'a' : 'div';
             return (
@@ -60,6 +60,7 @@ const memberNames = people.map((p) => p.data.name.en);
           })}
         </section>
       )}
+      {area.data.clip && <LocalVideo video={area.data.clip} lang={lang} />}
       {area.data.video && <VideoEmbed url={area.data.video} title={area.data.title} lang={lang} />}
     </div>
     <aside class="area-aside">

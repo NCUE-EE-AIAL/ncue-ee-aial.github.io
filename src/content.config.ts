@@ -56,6 +56,8 @@ const research = defineCollection({
     /** Optional figure: a photo next to this file, e.g. ./arm.jpg (run it through `npm run photos` first). Needs imageAlt. */
     image: image().optional(),
     imageAlt: z.string().optional(),
+    /** Heading over the showcase; defaults to "Featured work" / 代表性成果 (e.g. "Lab equipment" when it shows hardware). */
+    showcaseTitle: z.string().min(1).optional(),
     /** Optional wide figures for the area's flagship work, shown under the text; each links out (usually its GitHub repo). */
     showcase: z.array(z.strictObject({
       title: z.string(),
@@ -66,6 +68,8 @@ const research = defineCollection({
     })).default([]),
     /** Optional YouTube video; loads only when a visitor clicks it. */
     video: z.url().optional(),
+    /** Optional short video kept in public/videos/ (same fields as a news video), shown under the showcase. */
+    clip: localVideo.optional(),
   }).refine((r) => !r.image || !!r.imageAlt, {
     error: 'image needs imageAlt (a one-line description for screen readers)',
   }),
