@@ -1,0 +1,9 @@
+# Source: Brian, 2026-12-12: bought ROC year 95 (2006); open loop only, under repair. Model number not read yet.
+name:
+  en: "KUKA six-axis robotic arm on a linear track"
+  zh: "KUKA 六軸機械手臂（含線性滑軌）"
+category: robot
+note:
+  en: "Open-loop control only for now; being repaired"
+  zh: "目前只能開迴路操作，檢修中"
+order: 6

@@ -1,0 +1,9 @@
+# Source: Brian, 2026-12-12: 警衛機器人, archived.
+name:
+  en: "Guard robot (pan-tilt turret)"
+  zh: "警衛機器人（雙軸雲台）"
+category: robot
+note:
+  en: "Archived"
+  zh: "已封存"
+order: 8

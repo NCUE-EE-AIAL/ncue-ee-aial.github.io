@@ -4,6 +4,12 @@ summary: "Dual-camera stereo imaging, image processing and graphics for recoveri
 icon: camera
 order: 5
 keywords: ["stereo vision", "depth estimation", "3D imaging", "image processing", "computer graphics", "Transformer"]
+showcaseTitle: "Lab equipment"
+showcase:
+  - title: "Dual-camera stereo imaging rig"
+    image: ./stereo-rig.jpg
+    alt: "Two industrial cameras side by side on top of an aluminium-profile frame, each on a motor-driven mount with a motor between them; three motor drives sit inside the frame and a National Instruments data-acquisition unit stands on the table beside it."
+    text: "Two industrial cameras, each on a motor-driven mount so its viewing angle can be adjusted, capture the stereo image pairs."
 ---
 
 Cameras see in two dimensions, but robots, inspection systems and interactive devices need to know how far away things are. Recovering depth reliably from ordinary cameras, under changing light and with limited computing power, remains an open engineering problem.

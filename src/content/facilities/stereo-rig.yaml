@@ -1,0 +1,9 @@
+# Source: Brian, 2026-12-12 (photo).
+name:
+  en: "Dual-camera stereo imaging rig"
+  zh: "雙鏡頭立體成像平台"
+category: sensor
+note:
+  en: "Two industrial cameras on motor-driven mounts"
+  zh: "兩台工業相機，裝在馬達驅動的座台上"
+order: 7
