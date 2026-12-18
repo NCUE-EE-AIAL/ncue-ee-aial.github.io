@@ -5,7 +5,7 @@ icon: shield
 order: 4
 keywords: ["face recognition", "speaker verification", "authentication", "invigilation", "edge AI"]
 image: ../../albums/2024-10-iet-iceta/poster-ting-yi-lin.jpg
-imageAlt: "Ting-Yi Lin presenting the two-step voice and face authentication poster at the 2024 IET ICETA conference."
+imageAlt: "Tingyi Lin presenting the two-step voice and face authentication poster at the 2024 IET ICETA conference."
 # two-step-workflow.jpg: doc/workflow.svg from the public Two-step-Authentication-Multi-biometric-System repo, rendered to JPEG.
 # invigilation-flow.jpg: redrawn from the flow diagram and figures in the Invigilation-Using-Lightweight-Semantic-Analysis README. 2026-10-24.
 showcase:

@@ -11,7 +11,7 @@ consentBy: "Ting-Yi Lin (Brian), 2026-10-24: photos already public on the old la
 photos:
   - src: ./poster-ting-yi-lin.jpg
     alt:
-      en: "Ting-Yi Lin in a suit pointing at the two-step authentication poster, board PA-01"
+      en: "Tingyi Lin in a suit pointing at the two-step authentication poster, board PA-01"
       zh: "林庭毅穿西裝，指著編號 PA-01 的雙階段身分驗證海報"
   - src: ./poster-kuan-wei-chen.jpg
     alt:
